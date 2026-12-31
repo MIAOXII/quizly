@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miaoxii.vercel.app/sitemap.xml

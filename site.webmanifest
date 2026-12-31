@@ -1,0 +1,16 @@
+{
+  "name": "Quizly \u2014 Frontend Quiz Platform",
+  "short_name": "Quizly",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#efe9e3",
+  "theme_color": "#114149",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
